@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#013230">
+<meta name="description" content="Ôn tập trắc nghiệm Triết học Mác - Lênin: luyện theo chương, thi thử 50 câu, lưu lịch sử và câu sai.">
+<title>Ôn tập Triết học Mác - Lênin</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23013230'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ff6a1f' font-family='Times New Roman,serif' font-weight='700'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Áp dụng theme sớm để tránh nháy màn hình
+  (function(){try{var t=localStorage.getItem('tq_theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body>
+<header class="topbar">
+  <a href="#/" class="brand" aria-label="Trang chủ">
+    <span class="logo">T</span>
+    <span class="brand-text">Ôn Triết <b>Mác - Lênin</b></span>
+  </a>
+  <nav class="nav">
+    <a href="#/" data-nav="home">Trang chủ</a>
+    <a href="#/exam" data-nav="exam">Thi thử</a>
+    <a href="#/history" data-nav="history">Lịch sử</a>
+  </nav>
+  <button id="themeBtn" class="icon-btn" aria-label="Đổi chế độ sáng/tối" title="Sáng / Tối">
+    <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg>
+  </button>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<nav class="bottom-nav" aria-label="Điều hướng">
+  <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg><span>Chương</span></a>
+  <a href="#/exam" data-nav="exam"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M6 2h9l5 5v15H6zM14 3v5h5M9 12h8v2H9zm0 4h8v2H9z"/></svg><span>Thi thử</span></a>
+  <a href="#/history" data-nav="history"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M13 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-2.05-4.95L15 10h7V3l-2.64 2.64A8.97 8.97 0 0 0 13 3zm-1 5v5l4.25 2.52.77-1.28L13.5 12.2V8z"/></svg><span>Lịch sử</span></a>
+</nav>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
